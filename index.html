@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>animation</title>
+<style>
+	button {
+	    width: 50px;
+	    height: 50px;
+	    border-radius: 50px;
+		background: lightblue;
+		border: 1px solid gray;
+		display: block;
+	} #batmobile {
+		position: relative;
+		left: 10px;
+		animation-name: letsgo;
+		animation-duration: 3s;
+        animation-fill-mode: backwards;
+		animation-timing-funtion: ease-in;
+	} @keyframes letsgo {
+		0% {left: 10px}
+		100% {left: 120vw;}
+	}
+</style>
+</head>
+	
+<body>
+	<h1 style="font-family: Constantia, 'Lucida Bright', 'DejaVu Serif', Georgia, serif">Batmobile Test Drive</h1>
+    <button>Start!</button>
+<img id="batmobile" src="batmobile.png" />
+</body>
+</html>
